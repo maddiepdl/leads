@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f7f9fa;
+  color: #111;
+}
+
+.container {
+  width: 320px;
+  margin: 40px auto;
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #e6eef0;
+}
+
+input, select, button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  background: #0abab5; /* tiffany blue */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
